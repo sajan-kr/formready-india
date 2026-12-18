@@ -1,0 +1,6 @@
+{
+  "name": "FormReady India",
+  "description": "Free browser-based document preparation tools for Indian government job applicants. Resize photos, prepare signatures, compress, merge, and split PDFs securely in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
